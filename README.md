@@ -1,2 +1,0 @@
-# Salwa-yakult
-Have fun
